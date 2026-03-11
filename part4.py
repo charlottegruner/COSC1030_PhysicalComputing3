@@ -14,7 +14,7 @@ def blink(stop_event):
         while not stop_event.is_set():
             ### TO DO: code that blinks your LED pattern
     finally:
-        ### TO DO: code that should be done to free up the LED's GPIO
+        ### TO DO: code that should be done to free up the LED's GPIO and turn off the light
         print("Done blinking")
 
 def sensor_loop(shared_threshold):
